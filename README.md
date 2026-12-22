@@ -17,7 +17,7 @@ A colleague changes a contact name while you edit both the deadline and the cont
 Test one synthetic video frame without a sample file. In an empty directory with Node.js, npm and FFmpeg on your PATH, this command downloads a pinned GitHub snapshot and its dependencies into npm’s cache and runs the check.
 
 ```sh
-npm exec --yes --ignore-scripts --package=https://codeload.github.com/Zhang159515/fluent-ffmpeg-compat/tar.gz/30b22550556f9377ebdbd179b143ad307458e41c -- ffmpeg-compat --probe-video rawvideo
+npm exec --yes --ignore-scripts --package=https://codeload.github.com/Zhang159515/fluent-ffmpeg-compat/tar.gz/c2dcc45a868630e9c8d8779285c8e0f14d9808fa -- ffmpeg-compat --probe-video rawvideo
 ```
 
 With Node.js 24, npm 11 and FFmpeg 9.0 on macOS, the result was `PASSED   rawvideo 320x240 at 25 fps | 115200 bytes`. This checks one encoder and one configuration. For a real input video, try the [streaming thumbnail example](https://github.com/Zhang159515/fluent-ffmpeg-compat/blob/master/examples/thumbnail.js).
