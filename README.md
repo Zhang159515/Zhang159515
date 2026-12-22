@@ -8,7 +8,7 @@ I maintain two independent forks of archived projects. You can try the text exam
 
 A colleague changes a contact name while you edit both the deadline and the contact. Strict replay spots the conflict in the second edit and keeps the entire receiving draft, including its original deadline. In the sample, select **Restore original** (恢复为修改前) to see both edits succeed.
 
-[Recover saved patches](https://github.com/Zhang159515/grapheme-patch#recover-saved-patches) · [Regression tests](https://github.com/Zhang159515/grapheme-patch/tree/master/test)
+[Fix `URIError: URI malformed` in diff-match-patch](https://github.com/Zhang159515/grapheme-patch#fix-urierror-uri-malformed-when-exporting-a-patch) · [Recover saved patches](https://github.com/Zhang159515/grapheme-patch#recover-saved-patches) · [Regression tests](https://github.com/Zhang159515/grapheme-patch/tree/master/test)
 
 ## [Fluent FFmpeg Compat](https://github.com/Zhang159515/fluent-ffmpeg-compat)
 
@@ -21,3 +21,5 @@ npm exec --yes --ignore-scripts --package=https://codeload.github.com/Zhang15951
 ```
 
 With Node.js 24, npm 11 and FFmpeg 9.0 on macOS, the result was `PASSED   rawvideo 320x240 at 25 fps | 115200 bytes`. This checks one encoder and one configuration. For a real input video, try the [streaming thumbnail example](https://github.com/Zhang159515/fluent-ffmpeg-compat/blob/master/examples/thumbnail.js).
+
+[Detect when `mpeg1video` changes 120 fps to 60 fps](https://github.com/Zhang159515/fluent-ffmpeg-compat#when-ffmpeg-changes-the-frame-rate)
